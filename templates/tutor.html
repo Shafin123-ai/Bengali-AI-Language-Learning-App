@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card detail"><h1>AI শিক্ষককে প্রশ্ন করো</h1><form method="post"><textarea name="question" rows="4" required>{{question}}</textarea><button class="btn">প্রশ্ন পাঠাও</button></form>{% if answer %}<p class="feedback">{{answer}}</p>{% endif %}</section>{% endblock %}
