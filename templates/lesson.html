@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card detail"><small>{{lesson.level}}</small><h1>{{lesson.title}}</h1><p>{{lesson.body}}</p><h3>উদাহরণ</h3><ul>{% for x in lesson.examples %}<li>{{x}}</li>{% endfor %}</ul><a class="btn" href="/practice">অনুশীলন করো</a></section>{% endblock %}
