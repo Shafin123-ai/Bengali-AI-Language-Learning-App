@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card"><h1>শেখার ইতিহাস</h1>{% for r in rows %}<article class="history"><b>{{r.kind}}</b><p>{{r.prompt}}</p><p>{{r.response}}</p><small>{{r.created_at}}</small></article>{% else %}<p>কোনো ইতিহাস নেই।</p>{% endfor %}</section>{% endblock %}
