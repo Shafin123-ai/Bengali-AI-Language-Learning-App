@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card detail"><h1>বাক্য সম্পূর্ণ করো</h1><p>{{prompt}}</p><form method="post"><input name="answer" required placeholder="উত্তর লিখো"><button class="btn">যাচাই</button></form>{% if feedback %}<p class="feedback">{{feedback}}</p>{% endif %}</section>{% endblock %}
